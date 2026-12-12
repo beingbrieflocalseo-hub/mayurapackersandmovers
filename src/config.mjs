@@ -9,8 +9,8 @@
 export const site = {
   // Live address. With a custom domain, set url to it (no trailing slash) and basePath to "".
   // It is used for canonical URLs, Open Graph tags, sitemap.xml and robots.txt.
-  url: "https://beingbrieflocalseo-hub.github.io/mayurapackersandmovers",
-  basePath: "/mayurapackersandmovers",
+  url: "https://mayurapackersandmovers.vercel.app",
+  basePath: "",
   lastModified: "2026-12-11",
   language: "en-IN",
   themeColor: "#0b1f4a",
